@@ -4,7 +4,7 @@ from shapely.geometry import Point
 
 def load_taxi_data(csv_file):
     """
-    Load raw taxi CSV and convert to a geospatial dataframe.
+    Load raw taxi CSV and convert to a GeoDataFrame.
     """
     df = pd.read_csv(csv_file)
 
